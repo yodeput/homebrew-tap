@@ -1,6 +1,6 @@
 cask "neonoto" do
-  version "1.0.0"
-  sha256 "21b09aa17c322b5c65318c3a77bb13fdf46c6d8664dc3c51e0a512928985f09d"
+  version "1.1.0"
+  sha256 "9dc624b5665eed7a6dc2a0f9e86f712b9c72999fc2ae86dd0ee6a191bc763fa3"
 
   url "https://github.com/yodeput/NeoNoto/releases/download/v#{version}/NeoNoto-#{version}-universal.dmg"
   name "NeoNoto"
